@@ -1,6 +1,6 @@
-# YAGNI Principle Portfolio
+# YAGNI Principle Project
 
-A Spring Boot 4 portfolio project demonstrating a practical, tested understanding of the **YAGNI (You Aren't Gonna Need It)** principle. Four realistic scenarios each pair a "violation" (generality or infrastructure built for a requirement that was anticipated but never arrived) with a "solution" (the same behavior, built for the requirement that actually exists), backed by JUnit 5 tests that prove the two sides behave identically wherever the violation side is actually used.
+A Spring Boot 4 project that demonstrates a practical, tested understanding of the **YAGNI (You Aren't Gonna Need It)** principle. Four scenarios each pair a "violation" (generality or infrastructure built for a requirement that was anticipated but never arrived) with a "solution" (the same behavior, built for the requirement that actually exists), backed by JUnit 5 tests proving the two sides behave identically wherever the violation side is actually used.
 
 ## Overview
 
@@ -13,7 +13,7 @@ Building for a future requirement that hasn't arrived creates concrete, measurab
 - **False readiness**: a codebase that looks prepared for change is not the same as one that is actually easy to change when a real requirement shows up
 - **Reading tax**: understanding the one path that matters requires first ruling out all the paths that don't
 
-This portfolio demonstrates these costs and their solutions across four scenarios: a speculative export-configuration surface, a speculative storage-backend abstraction, a speculative plugin mechanism, and a speculative promotion-strategy dispatcher.
+This project walks through those costs and their fixes across four scenarios: a speculative export-configuration surface, a speculative storage-backend abstraction, a speculative plugin mechanism, and a speculative promotion-strategy dispatcher.
 
 ## Scenarios
 
@@ -228,4 +228,4 @@ Orlando Villegas (orvigas@gmail.com)
 
 ## License
 
-This is a portfolio project for educational purposes.
+This is a project for educational purposes.
